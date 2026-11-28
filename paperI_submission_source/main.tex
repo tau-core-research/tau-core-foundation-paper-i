@@ -58,7 +58,7 @@
 \large Foundation Paper I (Normative Full Reference Edition)}
 \author{Jozsef Olcsak\\
 \small Independent researcher\\{\small ORCID: \href{https://orcid.org/0009-0003-7311-6522}{0009-0003-7311-6522}}}
-\date{Last revised: 14 November 2026}
+\date{Last revised: 28 November 2026}
 
 \begin{document}
 
@@ -77,10 +77,10 @@ Inside a special dagger-Frobenius record completion, a complete source-owned rec
 \end{abstract}
 
 \begin{center}\fbox{\begin{minipage}{0.94\linewidth}\small
-\textbf{Revision note (27 November 2026).} After an independent audit, two corpus-wide decisions apply to this manuscript.
-(i)~The galactic acceleration scale $a_0$ is \emph{one fitted parameter} ($k=1$). The SPARC value $a_0=(1.20\pm0.02_{\rm stat}\pm0.15_{\rm sys})\times10^{-10}\,\mathrm{m\,s^{-2}}$ replaces the formerly ``derived'' values $a_0^{\rm KH}(0)=0.90\times10^{-10}\,\mathrm{m\,s^{-2}}$ and $(5\sqrt{3}/48)\,cH_0=1.18\times10^{-10}\,\mathrm{m\,s^{-2}}$; the latter is quoted only as a numerical coincidence. Only the redshift \emph{shape} $E(z)\,|1-\frac{3}{4}\Omega_m(z)|/|1-\frac{3}{4}\Omega_{m,0}|$ is retained as a conditional prediction. The inversion SPARC\,$\to H_0$ is withdrawn as circular, and clock anomalies computed with $a_0^{\rm KH}(0)$ scale by $(a_0/a_0^{\rm KH}(0))^2\simeq1.77$ (all remain null-test passes).
-(ii)~The early-Universe history is an LQC-type bounce followed by Starobinsky $R^2$ inflation (Paper~24). The post-bounce thermal-reheating branch ($T_{\rm reh}\simeq10^{18}$\,GeV) and its thermal leptogenesis are withdrawn; the bounce supplies pre-inflationary initial conditions only (cf.\ Ashtekar \& Sloan, Phys.\ Lett.\ B \textbf{694}, 108 (2010); Agullo, Ashtekar \& Nelson, Phys.\ Rev.\ Lett.\ \textbf{109}, 251301 (2012); Bonga \& Gupt, Gen.\ Rel.\ Grav.\ \textbf{48}, 71 (2016)).
-Table and figure entries that depend on the superseded choices have not yet been regenerated.
+\textbf{Revision note (28 November 2026).} Following the November 2026 foundational and phenomenological audits (\texttt{D1}--\texttt{D3}, \texttt{C01}--\texttt{C34}), three corpus-wide decisions govern this manuscript:
+(i)~In downstream galactic/cosmological applications (\texttt{D1}), the acceleration scale $a_0=(1.20\pm0.02_{\rm stat}\pm0.15_{\rm sys})\times10^{-10}\,\mathrm{m\,s^{-2}}$ is \emph{one fitted parameter} ($k=1$). At Planck $H_0=67.36\;\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $\Omega_{m,0}=0.3153$, the Kodama--Hayward formula evaluates to $a_0^{\rm KH}(0)=0.9015\times10^{-10}\,\mathrm{m\,s^{-2}}$, whereas $(5\sqrt{3}/48)\,cH_0=1.1808\times10^{-10}\,\mathrm{m\,s^{-2}}$ omits $|1-\frac{3}{4}\Omega_{m,0}|$ and is quoted solely as a bare de Sitter numerical coincidence; only the normalized redshift \emph{shape} $E(z)\,|1-\frac{3}{4}\Omega_m(z)|/|1-\frac{3}{4}\Omega_{m,0}|$ is retained as a conditional prediction, while any SPARC\,$\to H_0$ inversion is withdrawn as circular.
+(ii)~In downstream early-Universe models (\texttt{D2}--\texttt{D3}), an LQC-type bounce supplies pre-inflationary initial conditions prior to Starobinsky $R^2$ inflation (Paper~24; cf.\ Ashtekar \& Sloan, Phys.\ Lett.\ B \textbf{694}, 108 (2010); Agullo, Ashtekar \& Nelson, Phys.\ Rev.\ Lett.\ \textbf{109}, 251301 (2012); Bonga \& Gupt, Gen.\ Rel.\ Grav.\ \textbf{48}, 71 (2016)); direct bounce thermal reheating ($T_{\rm reh}\simeq10^{18}$\,GeV) and the unverified 1-loop scale ansatz $m_3=50.36$\,meV (\texttt{C19}) are withdrawn.
+(iii)~Within Foundation Paper~I (\texttt{C23}--\texttt{C34}), the former ``single ontic postulate (\texttt{POST-OCC-NU1})'' shorthand and unscripted downstream phenomenological figures are withdrawn in favor of this manuscript's explicit architectural postulates \textup{(P1)--(P7)} and completion assumptions \textup{A1--A9}, definitional conventions $\beta=2$ (\texttt{C03}) and $\ell_*^2:=24\pi\ell_P^2$ (\texttt{C06}), and full normative English/Hungarian manuscript parity (\texttt{C34}; \texttt{NATURE\_LEVEL\_CLOSURE = false}).
 \end{minipage}}\end{center}
 
 
@@ -106,9 +106,12 @@ occupies the class or that $\beta_B$ is already exhaustive.
 \fbox{\begin{minipage}{.90\linewidth}
 \textbf{Dependency and ownership box.}
 
-\textbf{Inputs from earlier papers:} none within the Tau Core paper sequence.
-The manuscript declares every imported mathematical and standard-physics
-ingredient at the point of use.
+\textbf{Inputs from earlier papers:} none upstream in the Tau Core sequence.
+Sections~1--12 are logically self-contained and declare every mathematical and
+standard-physics premise (\textup{(P1)--(P7)}, \textup{A1--A9}) at the point of
+use, whereas Section~\ref{sec:downstream-series-interface} and explicit forward
+remarks summarize downstream companion boundaries (Papers~II--VII-C and
+\texttt{TD-0}--\texttt{TD-III}) without using them as premises for Paper~I's theorems.
 
 \textbf{Results owned here:} the atemporal seed--body--observer architecture;
 source freeze, null and body-first rules; the common primitive-readout law;
@@ -207,11 +210,13 @@ legacy selection language is shorthand for this same distinction.
 
 \section{Purpose and claim boundary}
 
-This manuscript states the Tau Core foundation language and the strongest
-currently frozen physical completion in a form that can be criticized,
-reproduced, and rejected.  It is self-contained: no result from another Tau
-Core manuscript, repository, or unpublished analysis is used as a premise or
-as evidence for any claim made here.
+This manuscript states the Tau Core foundation language and its conditional
+minimum-viable physical completion in a form that can be criticized,
+reproduced, and rejected. Its core mathematical development (Sections~1--12) is
+logically self-contained: no downstream phenomenological fit or companion
+calculation is used as a premise or as evidence for any theorem proved here, while
+forward-looking remarks and Section~\ref{sec:downstream-series-interface}
+explicitly cross-reference companion manuscripts that own later technical modules.
 
 The claim boundary has two levels.  At the foundational level, the paper
 defines an atemporal body/readout architecture and its audit discipline.  At
@@ -239,10 +244,12 @@ predeclared discriminator survives testing.
 
 \subsection*{Series position and notation}
 
-The three manuscripts separate architecture, source sufficiency and record
-transport so that a result at one level is not silently promoted at another.
-Figure~\ref{fig:foundation-series-map} is navigational only; this manuscript
-remains self-contained in the sense stated above.
+The nine-manuscript foundational sequence (Papers~I--VII-C) separates
+architecture, source sufficiency, record transport, parent selection, temporal
+descent, quantum readout, and joint terminal assembly so that a result at one
+level is not silently promoted at another.
+Figure~\ref{fig:foundation-series-map} is navigational only; the proofs of
+Sections~1--12 remain independent of downstream companions as stated above.
 
 \begin{figure}[H]
   \centering
@@ -734,7 +741,7 @@ ownership cannot be inferred without an independent base freeze or
 reconstruction.
 \end{proposition}
 
-This is a role theorem, not a two-substance theorem.  The exact family
+This is a role theorem, not a two-substance theorem. Under the action-minus-load convention $\mathcal A^{(\alpha)}(M):=\mathcal A_0^{(\alpha)}(M)-\mathcal I_1^{(\alpha)}(M)$, the exact family
 \begin{equation}
  \mathcal A_0^{(\alpha)}(M)
  =\frac12\langle M-\alpha d,K(M-\alpha d)\rangle,
@@ -743,8 +750,8 @@ This is a role theorem, not a two-substance theorem.  The exact family
  =(1-\alpha)\langle Kd,M\rangle,
  \label{eq:seed-base-ownership-counterfamily}
 \end{equation}
-with $K\succ0$ and $d\ne0$ has the same occupied minimizer $M=d$ and Hessian
-$K$ for every $\alpha$, but zero-source minimizer $\alpha d$.  Hence the
+with $K\succ0$ and $d\ne0$ has total action $\frac12\langle M-d,K(M-d)\rangle+\frac{\alpha^2-1}{2}\langle d,Kd\rangle$, giving the same occupied minimizer $M=d$ and Hessian
+$K$ for every $\alpha$, while its zero-source minimizer ($\mathcal I_1^{(\alpha)}\equiv 0$) is $\alpha d$.  Hence the
 occupied body and its Hessian do not identify the base/seed allocation.  A
 physical zero-source comparison or equivalent intervention is indispensable;
 ontic separateness, universal-seed occupation and the homogeneity class of
@@ -2570,15 +2577,14 @@ with unit relative gains $(g_\phi,g_{\rm CCR},g_{\rm clk},g_\Sigma)=(1,1,1,1)$:
  \mathcal A_*=C_G\ell_H^4=\frac{\ell_H^2}{6\kappa}.
  \label{eq:paperi-common-action-lock}
 \end{equation}
-Consequently, in the two-orientation ($\nu=\pm 1$) 4D Hodge-complete convention
-($\tau_R=3$ degree orbits $\{0,4\},\{1,3\},\{2\}\implies\bar\kappa_V=2/\tau_R=2/3$,
-$U_R^2=2\ell_H^2$), one obtains $\ell_H^2=48\pi\hbar G/c^3=48\pi\ell_P^2$
+Consequently, in the two-orientation ($\nu=\pm 1$) 4D Hodge convention where
+$\tau_R=3$ degree orbits $\{0,4\},\{1,3\},\{2\}$ ($\bar\kappa_V=2/\tau_R=2/3$,
+$U_R^2=2\ell_H^2$) are adopted as a definitional normalization (\texttt{C06}), one sets $\ell_H^2:=48\pi\hbar G/c^3=48\pi\ell_P^2$
 (\texttt{SHR-QGGRAVLOCK1}, $\mathcal I_{\hbar G}:=G\hbar/(c^3\ell_H^2)=\bar\kappa_V/(32\pi)=1/(48\pi)$).
-In the downstream single-orientation ($|\nu|=1$) $K_4$ simplicial plaquette
-convention where the elementary area quantum is $\ell_*^2 := \frac{1}{2}\ell_H^2 = N!\,\pi\,\ell_P^2 = 24\pi\ell_P^2$
-($N=4$, $N!=24$), this is equivalently the human-unit-independent dimensionless
-simplicial Planck invariant $\tilde\hbar_{\rm geom}:=\hbar G/(c^3\ell_*^2)=\ell_P^2/\ell_*^2=2\mathcal I_{\hbar G}=1/(24\pi)$
-($\tilde\hbar_{\rm alg}:=r_{\rm seed}=1/N=1/4$).
+In the downstream single-orientation ($|\nu|=1$) plaquette convention
+$\ell_*^2 := \frac{1}{2}\ell_H^2 = 24\pi\ell_P^2$ (\texttt{C06}), this corresponds to the dimensionless
+Planck action ratio $\tilde\hbar_{\rm geom}:=\hbar G/(c^3\ell_*^2)=\ell_P^2/\ell_*^2=2\mathcal I_{\hbar G}=1/(24\pi)$
+(alongside the uniform simplex vertex weight $\tilde\hbar_{\rm alg}:=r_{\rm seed}=1/4$).
 Within Paper~I's narrow parent scope, Eq.~\eqref{eq:paperi-common-action-lock}
 remains a conditional cross-terminal normalization lock rather than a derivation
 of the SI decimal value of $\hbar$ (which defines the human metrological orbit
@@ -2670,10 +2676,10 @@ For clarity, we list the main non-results.
   \item It does not predict \(G\), \(\Lambda\), \(\hbar\), gauge couplings,
   particle masses, or other constants numerically in human SI units from narrow
   Paper-I parent data alone.  In the downstream $K_4$ scalar-15 specialization
-  (\texttt{Paper VII-C}, \texttt{Paper 21}, \texttt{Paper 22}), the single-orientation
-  plaquette scale $\ell_*^2 = \frac{1}{2}\ell_H^2 = 24\pi\ell_P^2$ fixes the
-  unit-free geometric Planck invariant $\tilde\hbar_{\rm geom}=\ell_P^2/\ell_*^2=1/(24\pi)=2\mathcal I_{\hbar G}$
-  (equivalently $M_*/E_P=1/\sqrt{24\pi}$) and obtains SI values from one
+  (\texttt{Paper VII-C}, \texttt{Paper 21}, \texttt{Paper 22}), adopting as a definitional convention (\texttt{C06}) the single-orientation
+  plaquette scale $\ell_*^2 := \frac{1}{2}\ell_H^2 = 24\pi\ell_P^2$ sets the
+  dimensionless Planck ratio $\tilde\hbar_{\rm geom}=\ell_P^2/\ell_*^2=1/(24\pi)=2\mathcal I_{\hbar G}$
+  (equivalently $M_*/E_P=1/\sqrt{24\pi}=M_{\mathrm{Pl,red}}/\sqrt{3}$ in reduced Planck units) and obtains SI values from one
   CODATA anchor; this is neither a narrow Paper-I result nor a Tau prediction
   of the human SI definition of $G$ or $\hbar$.
   The equality $\mathcal A_*=S_0/(2\pi)=\hbar$ above is a four-terminal
@@ -2885,66 +2891,23 @@ occupies this class, or that acceleration, dark energy or a particular
 $H(z)$ has been derived.  Inferring the upstream lock from observed expansion
 would reverse the generative arrows of this paper.
 
-\section{Downstream series interface and three-pillar closure boundary}
+\section{Downstream series interface and companion claim boundaries}
 \label{sec:downstream-series-interface}
 
 % BEGIN OBSERVER UPDATE 20260914
-\subsection{Observer realization: inherited results and physical boundary}
+\paragraph{Observer realization boundary (owned by Technical Companion TD-II and Foundation Paper~VI).}
 \label{sec:observer-update-20260914}
-The current observer programme distinguishes a conditional mathematical
-construction from an occupied physical measuring system. The source order
-remains base plus one universal seed, stabilized morphological response,
-observer--source restriction, shared descriptor, and resolved terminal
-readouts. Neither a detector nor an empirical residual constructs the parent
-body backwards. Dynamics below concern downstream subsystems only.
-
-Technical Paper TD-II (Body-to-Readout Derivation) owns the following
-results. The existing joint source action fixes static and frequency-dependent
-response together. Variation of the BRAC potential couples to the field
-square; a linear field coupling is a distinct comparator unless derived by
-expansion about an occupied background. Fixed canonical means select a unique
-coherent state in a finite positive harmonic packet only if there is no excess
-fluctuation energy. This is a free/asymptotic preparation statement, not the
-ground state of an interacting detector. For the existing coupled harmonic
-pair, the joint ground is pure but either local subsystem is mixed, with its
-covariance fixed by the complete joint Hamiltonian.
-
-These are conditional derivations and internal numerical checks. The actual
-observer--source context, physical preparation process, kinetic/energy
-calibration and stable operational resolution remain unproved. The existing
-ORA-T1 selector conditionally chooses stable quantizers when the occupied
-context, admissible partition family and positive closure barrier are supplied;
-it does not establish those physical premises. A computed ground state is not
-a preparation mechanism, and a covariance or optimal abstract measurement is
-not an implemented stable quantizer $Q_{OS}$.
-
-\paragraph{Ownership and use.}
-Technical Paper TD-II owns the contact, state and covariance derivations, while
-Foundation Papers IV, V and VI retain physical-selection, clock-descent and
-quantum-readout ownership, respectively. This paper imports only the
-consequences within its architectural scope. No observational dataset, baseline,
-frozen coefficient, score or empirical conclusion is revised here.
-
-\paragraph{Consequence for this paper.}
-The occupied observer--source context is relational instance data, not a uniquely selected observer identity inferred from the universal seed alone. Physical source realization and record preparation remain separate from conditional closure.
+Contact, coherent-state preparation, and coupled harmonic subsystem covariance are owned by Technical Companion~TD-II, while operational instrument/quantizer structure ($Q_{OS}$) is owned by Foundation Paper~VI; occupied observer--source incidence remains relational instance data rather than an output of Paper~I's architecture, and no empirical baseline or score is changed.
 % END OBSERVER UPDATE 20260914
 
 % BEGIN LAB UPDATE 20260915
-\subsection{Finite source-to-readout implementation and its scope}
-The current finite laboratory is a reproducible implementation, not a new Nature-selection theorem. The executable lab instantiates the forward order: supplied finite source genes, stabilized body, frozen-body observer response, stable acceptance cells, then terminal diagnostics. It searches finite components, not independently seeded galaxies or complete universes.
-\paragraph{Ownership and reproducibility.}
-Technical Paper TD-I owns the finite minimum/Hessian example, TD-II its ordered access and contact reduction, and TD-III its conditional propagation boundary. Code, declared priors, adverse controls and provenance are archived at \url{https://github.com/tau-core-research/tau-core-theory/tree/main/experiments/seed_evolution_lab}. Numerical tests are internal evidence only; no published empirical score is changed.
+\paragraph{Finite laboratory scope (owned by Technical Companions TD-I--TD-III).}
+Finite quartic minimum/Hessian examples, ordered contact reduction, and propagation checks are owned by Technical Companions~TD-I--TD-III (\url{https://github.com/tau-core-research/tau-core-theory/tree/main/experiments/seed_evolution_lab}) as internal numerical diagnostics rather than Nature-selection theorems.
 % END LAB UPDATE 20260915
 
 % BEGIN STATE UPDATE 20260918
-\subsection{Source identification and recovery}
-The observer audit separates a conditional forward construction from physical source selection. A frozen body, occupied observer incidence, preparation, complete instrument and stable resolution can determine records without selecting those inputs from Nature. Equal effects do not fix postmeasurement states, and symmetry within a chosen interaction family does not exclude other symmetric couplings.
-
-\paragraph{What remains of selection.}
-The positive relation-energy grammar admits different observer interactions with identical reduced symmetries or spectra but different instruments. The complete interaction may fix its forward output uniquely; a reduced packet does not. The original EOCC gradient prescription and an inertial reversible-plus-loss extension likewise require distinct physical ownership; shared equilibrium does not identify their actual evolution.
-
-\paragraph{Dependency and claim ownership.}
-Foundation VI and TD-II own the finite instrument/access proof; Foundation IV and TD-0 retain physical source selection; Foundation V, the temporalization synthesis and TD-I own the gradient/inertial distinction. Canonical assumptions, countermodels and calibration audits are in \url{https://github.com/tau-core-research/tau-core-theory/blob/main/docs/tau_rqm_instrument_to_record_bridge_001.md} and \url{https://github.com/tau-core-research/tau-core-theory/blob/main/docs/tau_core_temporal_seed_base_morphogenesis_branch_001.md}. No physical seed, Nature occupation or Tau-exclusive observation is established by this interface.
+\paragraph{Source identification and recovery boundary (owned by Foundation Papers~IV--VI).}
+Foundation Paper~VI and TD-II own finite instrument/access proofs, Foundation Paper~IV and TD-0 own physical source selection, and Foundation Paper~V and TD-I own the gradient/inertial distinction (\url{https://github.com/tau-core-research/tau-core-theory/blob/main/docs/tau_rqm_instrument_to_record_bridge_001.md}); equal terminal effects do not fix postmeasurement states or prove Nature occupation.
 % END STATE UPDATE 20260918
 
 % BEGIN PAIR READOUT UPDATE 20260927
@@ -2961,51 +2924,15 @@ Body-resident ordering/compatibility has observer-indexed lossy realizations; th
 These are conditional mathematics and standard-compatible controls, not Nature occupation or Tau-exclusive evidence. Stable $Q_{OS}$ and physical calibration remain open; empirical scores are unchanged.
 % END SOURCE INSTRUMENT RECONCILIATION 20261009
 
-\subsection{Downstream companion chain and the 14 November 2026 three-pillar reduction}
+\subsection{Division of labor across Foundation Papers II--VII-C and audit status}
 \label{sec:etcar-chain-20261110}
 \label{sec:foundations-f16-f20-20261112}\hypertarget{f16f20paperi}{}
-To orient readers across the complete programme without importing downstream phenomenology as evidence for the architectural theorems proved here, we record how the subsequent foundation and technical companions refine the open upstream arrows of Paper~I (Figures~\ref{fig:paperi-pregeometric}--\ref{fig:paperi-f41}):
+To orient readers across the nine-manuscript foundational series without importing downstream calculations or external figures into Paper~I's self-contained architectural core, we summarize the downstream ownership and November 2026 audit boundaries (\texttt{D1}--\texttt{D3}, \texttt{C01}--\texttt{C34}):
 \begin{enumerate}
-\item \emph{Finite unequal-time source--state response and Schur/continuation controls (\texttt{ET/CAR HSL}, \texttt{F16--F20}, Paper~IV, Paper~V, Paper~VII-A):} On the homogeneous 16-component normal carrier (\texttt{HSL}, owned by Paper~VII-A), coupled mean/Slater evolution and all nine retarded commutator blocks converge with fourth-order RK4 ratio $16.4278$ (and $8$-step Picard metric Volterra ratio $15.47$ in \texttt{F40}), retaining HSI's coarse-grid mean-binding qualification alongside the passing finest-grid guard. Sequential Schur elimination on $H_{\rm parent}=LL^\top\succ 0$ (\texttt{F18-T1}, \texttt{OCSR-H1}) preserves coercivity ($\lambda_{\min}(A_{\rm OCSR})=+0.15975372>0$, $\ell_{H,0}^{\rm OCSR}=-1.00786854<0$) against double subtraction (\texttt{D1}), arclength continuation (\texttt{F17-T1/T2}, \texttt{SMSD-H1}) isolates a fast/slow stage-relaxation gap $0.52188905\,\Gamma_0$, and activating the unique $S_4$-singlet common-mode star row ($\|E\cdot\text{common}\|_2=\sqrt{5}$, \texttt{COCA-H1}) fixes the \texttt{V19}-locked ratios $(\tilde A,\tilde c_4,\tilde c_6)=(-0.12358970,0.45354328,0.12437959)$ with $m_{\rm bg}=0.52320998$ and $m_{\rm eff}=2.12054781$, while operational differential clock ratios remain invariant under global $\tau,A_\tau>0$ rescalings (\texttt{F20-T1}).
-\item \emph{Spectral/Clifford unification, projector normalcy, and simplicial continuum limit (\texttt{U1}, \texttt{F1}, \texttt{HOMOG-K4 H1--H4}, Paper~IV, Paper~VII-C):} Euler--Pareto minimality $(|V|,|E|,|F|)=(4,6,4)$ selects $K_4$ (\texttt{UPR-P1*}), and Chung's normalized Laplacian on regular $K_4$ equals the Clifford Gram matrix, $\widehat{\Delta}_{K_4}=D^{-1/2}L_{K_4}D^{-1/2}=\frac{4}{3}P_\perp=G_{\mathrm{Cl}}$ (\texttt{U1}, \texttt{F1}). Consequently raw spectral projection (\texttt{C2}) and unit-Clifford normalization (\texttt{C1}) coincide identically, fixing $r_{\mathrm{seed}}=\omega(p_i)=1/4$ without Burg entropic tuning. Because pure spinor projectors satisfy $\Pi^2=\Pi$ ($\dot{r}\equiv 0$), the radial slope $\Gamma'_{1\text{-loop}}(1/4)<0$ is purely normal to $\mathcal{P}_1(M_2(\mathbb{C}))$, while the tangential $S^2$ Hessian at $+v_{\mathrm{root}}$ is $+4I_2\succ 0$. On periodic Freudenthal--Kuhn $K_4$ lattices (\texttt{HOMOG-K4}), exact local $S_4\times S_4$ gauge invariance forces the bare spectator stiffness to vanish identically ($\kappa_{\mathrm{dir}}^{\mathrm{bare}}\equiv 0$, closing \texttt{R4GATE-NATN1}), and $\Delta^4$ Regge/DEC energies $\Gamma$-converge at $\mathcal{O}(a^2)$ to continuum Einstein--Maxwell ($\eta_{\mathrm{EH}}/\eta_M=9/5$).
-\item \emph{Exterior Kodama holonomy, intensive KMS UV-invariance, and covariant 4D director closure (\texttt{U2}, \texttt{U3}, \texttt{F2}, \texttt{F3}, \texttt{COV-DIR C1--C4}, Paper~V, Paper~VII-A):} Applying the connection-free exterior derivative $\mathrm{d}$ to the Painlev\'e--Gullstrand Kodama 1-form $K$ yields $\mathrm{d}K=-r(2H^2+\dot{H})\,\mathrm{d}t\wedge\mathrm{d}r$, uniquely deriving $|\kappa_{\mathrm{KH}}(z)|=cH(z)|1-\frac{3}{4}\Omega_m(z)|$ and the half-period acceleration scale $a_0(z)=(\alpha_{\mathrm{OCSR}}/2)|\kappa_{\mathrm{KH}}(z)|$ ($\alpha_{\mathrm{OCSR}}=5\sqrt{3}/24$), whereas the kinematic ansatz violates $\mathrm{d}^2=0$ (\texttt{F2}). Extensive $a_{\mathrm{UV}}^{-2}$ entanglement area-law divergences renormalize $1/(4G_{\mathrm{ren}})$ symmetrically, leaving intensive KMS horizon ratios ($\beta_{\mathrm{KMS}}|\kappa_{\mathrm{KH}}|/(2\pi c)=1$, $\eta_{\mathrm{hor}}\equiv 1$, $M_*/E_P=1/\sqrt{24\pi}$) UV-invariant to \texttt{0.00e+00} (\texttt{U2}). In 4D continuum terminals (\texttt{U3}, \texttt{F3}, \texttt{COV-DIR}), a single closed-form dilogarithmic Lagrangian $W_{\mathrm{COCA}}(s)$ unifies inner-core $r^2$ screening with 60-decade Frullani deep-IR universality alongside a covariant unit-timelike director field $u^\mu$ ($u_\mu u^\mu=-1$) with finite $K_4$ singlet self-force $\frac{1}{2}GMm_{\mathrm{eff}}^2$ and exact stress-tensor momentum conservation.
-\item \emph{Single-postulate upstream boundary (\texttt{U4}, \texttt{F4}):} Across the downstream companion benchmarks summarized for reference in Figures~\ref{fig:paperi-sparc}--\ref{fig:paperi-clusters} ($k=0$ SPARC, standalone \texttt{RECFAST v1.5} Planck PR3 \texttt{Plik}, and 165-system cluster/group weak lensing, where $T_X<2.5\;\mathrm{keV}$ group AGN gas evacuation and $z>4$ \texttt{[C II]} kinematic degeneracy remain explicit open boundaries), the upstream postulate count contracts to \textbf{one irreducible ontic postulate}: Occupied Non-Triviality (\texttt{POST-OCC-NU1} / \texttt{EAS-SNPR-N1}, $\omega\neq\omega_0$), plus one external rate calibration $\Gamma_0$ (\texttt{NATURE\_LEVEL\_CLOSURE = false}). None of these downstream companion results is used as proof or empirical validation of Foundation Paper~I.
+\item \emph{Finite algebraic signatures, record transport, and parent-selection boundaries (Foundation Papers~II--IV, Technical Paper~VII-B):} Paper~II formalizes typed GNS representation uniqueness, four-qubit proper-marginal blindness ($174/255$ traceless Pauli directions), and onto-incidence Gram conditioning; Paper~III proves the conditional complete-edge Trace--Gram law under assumed finite recovery completeness and primitive extensivity, together with Petz recovery and \texttt{FOC-7}; Paper~IV proves the joint/split mixed-Hessian nonselection countermodel, conditional Fenchel--Young certificate uniqueness, and the $(\mathcal{A}_4,K_4)$ regular-simplex Gram identity $\widehat{\Delta}_{K_4}=\frac{4}{3}P_\perp=G_{\mathrm{Cl}}$ at uniform weight $r_{\mathrm{seed}}=1/4$ (\texttt{C24}), while classifying $\beta=2$ signature $(1,3)$ as a definitional convention (\texttt{C03}) and continuum Regge/DEC $\Gamma$-convergence as \texttt{OPEN} (\texttt{C28}); Paper~VII-B encodes the rank-seven support--port packet as the simultaneous zero locus of a class-minimal nonnegative defect sum (\texttt{C32}).
+\item \emph{Temporal descent, quantum readout, and joint terminal assembly (Foundation Papers~V, VI, VII-A):} Paper~V establishes cycle-vanishing proto-time integrability, the simultaneous factor-graph underdetermination theorem, and Painlev\'e--Gullstrand exterior Kodama holonomy $\mathrm{d}K=-r(2H^2+\dot{H})\,\mathrm{d}t\wedge\mathrm{d}r$, where under \texttt{D1} the galactic acceleration scale $a_0=(1.20\pm0.02_{\rm stat}\pm0.15_{\rm sys})\times10^{-10}\;\mathrm{m\,s^{-2}}$ is one fitted parameter ($k=1$) and only the normalized shape $E(z)|1-\frac{3}{4}\Omega_m(z)|/|1-\frac{3}{4}\Omega_{m,0}|$ is a conditional prediction; Paper~VI proves the loss-only classicality no-go, metric--symplectic quantum-terminal sufficiency, and the \texttt{OIR1} public-data identifiability boundary; Paper~VII-A owns the once-counted Einstein--Maxwell--matter assembly, finite 16-component \texttt{HSL} retarded response, and covariant unit-timelike director continuum (with AeST/QUMOND attributions \texttt{C12}, inner-core Solar-System screening, and the open nonlocal QUMOND Galactic quadrupole $Q_2$ tension \texttt{C29}).
+\item \emph{Scalar-15 RG branch and explicit premise inventory (Technical Paper~VII-C, \texttt{C23}):} Paper~VII-C isolates the recovery-complete symmetric scalar-15/type-II representation and Wetterich projection under the definitional scale convention $\ell_*^2:=24\pi\ell_P^2$ ($M_*=\overline{M}_P/\sqrt{3}$, \texttt{C06}), while downstream early-Universe models follow the LQC-bounce plus Starobinsky $R^2$ inflation history (\texttt{D2}--\texttt{D3}, withdrawing $T_{\mathrm{reh}}\simeq 10^{18}\;\mathrm{GeV}$ and the unverified $m_3=50.36\;\mathrm{meV}$ ansatz \texttt{C19}). Across Foundation Paper~I itself, all conditional claims rest explicitly on the architectural postulates \textup{(P1)--(P7)} and minimum-viable completion assumptions \textup{A1--A9} itemized in Appendix~A rather than a single ontic axiom (\texttt{NATURE\_LEVEL\_CLOSURE = false}).
 \end{enumerate}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.96\textwidth]{figures/fig_pregeometric_k4_regge_volterra.pdf}
-\caption{Downstream pregeometric $3+1\mathrm{D}$ Lorentzian metric emergence ($\operatorname{In}(g_{\mathrm{CHDF}}(1/4))=(1,3)$), $\Delta^4$ Regge/DEC continuum $\Gamma$-convergence ($\mathcal{O}(a^2)$, $\eta_{\mathrm{EH}}/\eta_M=1.8$), and coupled \texttt{HSL} 16-component retarded Volterra metric response (\texttt{F40}, \texttt{HOMOG-K4}; \texttt{NATURE\_LEVEL\_CLOSURE = false}).}
-\label{fig:paperi-pregeometric}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.96\textwidth]{figures/fig_sparc_rotcurves_and_rar.pdf}
-\caption{Downstream companion reference benchmark across the 171-galaxy SPARC database ($k_{\mathrm{gal}}=0$, $a_0^{\mathrm{OCSR}}=(5\sqrt{3}/48)cH_0=1.1808\times 10^{-10}\;\mathrm{m/s^2}$), shown for series context only; Foundation Paper~I does not claim empirical validation.}
-\label{fig:paperi-sparc}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.96\textwidth]{figures/fig_cmb_planck_spectra_and_covariance.pdf}
-\caption{Downstream standalone \texttt{RECFAST v1.5} Planck 2018 PR3 \texttt{plik\_lite\_v22} CMB companion benchmark ($\Omega_{A,\mathrm{eff}}/\Omega_b=(213\sqrt{3}-20)/65=5.368105$, $N_{\mathrm{eff}}=1$ dust-degeneracy posterior, and $\varepsilon_\phi<0.01252$ clock-scalar bound; \texttt{F48}).}
-\label{fig:paperi-cmb}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.96\textwidth]{figures/fig_clusters_coma_bullet_and_holdout.pdf}
-\caption{Downstream galaxy-cluster and group weak-lensing companion progression across 165 unique systems (Coma, Bullet Cluster \texttt{1E 0657-558}, CLASH, LoCuSS, CCCP, SPT+WtG, and HSC-XXL, explicitly recording the $T_X<2.5\;\mathrm{keV}$ group-evacuation boundary; \texttt{F49}).}
-\label{fig:paperi-clusters}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.96\textwidth]{figures/fig_f41_upstream_fragility_and_chain.pdf}
-\caption{Upstream sensitivity Jacobian and 15 November 2026 postulate/frontier closure (\texttt{U1--U4}, \texttt{F1--F4}, \texttt{C1--C4}): Chung's normalized Laplacian $\widehat{\Delta}_{K_4}=\frac{4}{3}P_\perp=G_{\mathrm{Cl}}$ unifies \texttt{C2} with \texttt{C1} at $r_{\mathrm{seed}}=1/4$, $\Pi^2=\Pi$ renders $\Gamma'_{1\text{-loop}}(1/4)<0$ normal to $\mathcal{P}_1(M_2(\mathbb{C}))$, intensive KMS horizon ratios remain UV-invariant (\texttt{0.00e+00}), and \texttt{Theorems~C1--C4} close operational superselection ($D_{OS}^{\mathrm{op}}(\nu)>0\iff|\nu|=1$), 1-loop RG-stable $K_4$ seesaw ($m_3=50.36\;\mathrm{meV}$), non-circular \texttt{RECFAST} $H_0^{\mathrm{Tau}}=67.34$ / $\Omega_{\Lambda,0}^{\mathrm{Tau}}=0.68437$, and post-\texttt{F49} collisional Virial--Bernoulli group retention ($0.9443$), keeping \texttt{NATURE\_LEVEL\_CLOSURE = false} strictly for \texttt{EAS-SNPR-N1} and blind observational gates.}
-\label{fig:paperi-f41}
-\end{figure}
 
 \clearpage
 
